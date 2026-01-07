@@ -1,0 +1,14 @@
+body { background:#f8f9fa; }
+/* Sidebar full-height layout */
+.sidebar { padding:0; }
+.sidebar-inner { background:#fff; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.08); display:flex; flex-direction:column; }
+/* Sticky on desktop, offcanvas on mobile */
+@media (min-width: 768px) {
+	.sidebar.d-none.d-md-block { display:block !important; }
+	.sidebar-inner { position: sticky; top: 80px; height: calc(100vh - 100px); }
+}
+.sidebar-top { border-bottom:1px solid #eee; }
+.avatar { width:72px; height:72px; margin:0 auto; border-radius:50%; background:linear-gradient(135deg,#4caf50,#2e7d32); color:#fff; display:flex; align-items:center; justify-content:center; font-size:28px; font-weight:700; }
+.list-group-item.active { background:#e9f7ef; color:#000; border-color:transparent; }
+.sidebar-bottom { border-top:1px solid #eee; }
+@media (max-width: 767px) { .sidebar-inner { height:auto; } }
